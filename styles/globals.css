@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { direction: rtl; }
+body { font-family: Vazirmatn, system-ui, -apple-system; background: #f8fafc; color: #0b1020; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.header { background: linear-gradient(90deg, rgba(13,110,253,0.06), rgba(99,102,241,0.03)); backdrop-filter: blur(6px); }
+.card { background: white; border-radius: 12px; padding: 18px; box-shadow: 0 8px 30px rgba(2,6,23,0.06); }
+.btn { background: #0b6ef6; color: white; padding: 10px 14px; border-radius: 10px; font-weight:600; }
